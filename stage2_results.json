@@ -1,0 +1,82 @@
+{
+  "validation_log_loss": {
+    "logistic regression": 0.15750143737412062,
+    "neural network": 0.14812675552773727
+  },
+  "chosen": "logistic regression",
+  "TEST: new drivers": {
+    "indicator only": {
+      "accuracy": 0.8617333333333334
+    },
+    "message, then indicator": {
+      "accuracy": 0.8580666666666666
+    },
+    "logistic regression": {
+      "accuracy": 0.939,
+      "log_loss": 0.16870876801876664,
+      "calibration_error": 0.0029489028239939384
+    },
+    "neural network": {
+      "accuracy": 0.9436,
+      "log_loss": 0.15497878125097833,
+      "calibration_error": 0.0023653156385651628
+    },
+    "gain over indicator only": [
+      0.07113166666666668,
+      0.0832
+    ],
+    "gain over message, then indicator": [
+      0.07579833333333333,
+      0.08620000000000001
+    ]
+  },
+  "TEST: harder city": {
+    "indicator only": {
+      "accuracy": 0.766
+    },
+    "message, then indicator": {
+      "accuracy": 0.8048
+    },
+    "logistic regression": {
+      "accuracy": 0.8798,
+      "log_loss": 0.3116795521544207,
+      "calibration_error": 0.019739663949817098
+    },
+    "neural network": {
+      "accuracy": 0.8806,
+      "log_loss": 0.3019029043559836,
+      "calibration_error": 0.021346452555785107
+    },
+    "gain over indicator only": [
+      0.10726499999999999,
+      0.12046833333333332
+    ],
+    "gain over message, then indicator": [
+      0.069665,
+      0.08026666666666667
+    ]
+  },
+  "by_message": {
+    "fresh, age 0-1": {
+      "accuracy": 0.9662162162162162,
+      "rows": 7696
+    },
+    "older, age 2+": {
+      "accuracy": 0.9156378600823045,
+      "rows": 4374
+    },
+    "no message": {
+      "accuracy": 0.9023890784982935,
+      "rows": 2930
+    }
+  },
+  "clue_importance": {
+    "indicator": 0.24906666666666666,
+    "speed": 0.06846666666666656,
+    "lane position": 0.04619999999999991,
+    "message": 0.09926666666666661
+  },
+  "checks_passed": 7,
+  "checks_total": 7,
+  "stage2_pass": true
+}
